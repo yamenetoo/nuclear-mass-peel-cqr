@@ -148,3 +148,10 @@ Mohamad Yamen AL-Mohamad — Department of Statistics, University of Tabriz.
 ## License
 
 MIT. See `LICENSE`.
+
+## Related statistical methods
+
+- [neural-distribution-transformation](https://github.com/yamenetoo/neural-distribution-transformation) — Monotone quantile coupling and confidence bands.
+- [Statistical-Repository](https://github.com/yamenetoo/Statistical-Repository) — Statistical inference and simulation research code.
+
+If this research is useful to you, consider starring the repository to bookmark it. Feedback and reproducible issue reports are welcome.

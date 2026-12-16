@@ -6,6 +6,15 @@
 
 Code for **Peel-CQR**, a conformal method that gives prediction intervals for nuclear binding energies whose coverage holds on nuclei measured *after* the training data.
 
+## Start here
+
+- [Main benchmark notebook](notebooks/nuclear_mass_conformal_v2.ipynb) · [Open in Colab](https://colab.research.google.com/github/yamenetoo/nuclear-mass-peel-cqr/blob/main/notebooks/nuclear_mass_conformal_v2.ipynb)
+- [Extended benchmark and ablations](notebooks/nuclear_mass_conformal_v3.ipynb)
+- [Mass table notebook](notebooks/adndt_mass_table.ipynb)
+- [Data provenance and original AME citations](data/ame/README.md)
+
+Coverage claims depend on the stated exchangeability assumptions. Extrapolation beyond the calibrated distances and refitting require separate justification; empirical temporal validation is not a universal coverage guarantee.
+
 ## The problem
 
 About 2,500 nuclear masses have been measured, but several thousand more nuclei are expected to exist, and their masses drive models of stellar nucleosynthesis. Machine-learning corrections to physics mass models now predict known masses to a few hundred keV, but a prediction for an unmeasured nucleus is only useful with an honest uncertainty.

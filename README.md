@@ -4,7 +4,16 @@
 
 # Peel-CQR: Calibrated Prediction Intervals for Nuclear Masses under Extrapolation
 
-Code for **Peel-CQR**, a conformal method that gives prediction intervals for nuclear binding energies whose coverage holds on nuclei measured *after* the training data.
+Code for **Peel-CQR**, a conformal method that gives prediction intervals for nuclear binding energies designed for nuclei measured *after* the training data, with coverage assessed under the assumptions described below.
+
+## Start here
+
+- [Main benchmark notebook](notebooks/nuclear_mass_conformal_v2.ipynb) · [Open in Colab](https://colab.research.google.com/github/yamenetoo/nuclear-mass-peel-cqr/blob/main/notebooks/nuclear_mass_conformal_v2.ipynb)
+- [Extended benchmark and ablations](notebooks/nuclear_mass_conformal_v3.ipynb)
+- [Mass table notebook](notebooks/adndt_mass_table.ipynb)
+- [Data provenance and original AME citations](data/ame/README.md)
+
+Coverage claims depend on the stated exchangeability assumptions. Extrapolation beyond the calibrated distances and refitting require separate justification; empirical temporal validation is not a universal coverage guarantee.
 
 ## The problem
 

@@ -4,7 +4,7 @@
 
 # Peel-CQR: Calibrated Prediction Intervals for Nuclear Masses under Extrapolation
 
-Code for **Peel-CQR**, a conformal method that gives prediction intervals for nuclear binding energies whose coverage holds on nuclei measured *after* the training data.
+Code for **Peel-CQR**, a conformal method that gives prediction intervals for nuclear binding energies designed for nuclei measured *after* the training data, with coverage assessed under the assumptions described below.
 
 ## Start here
 
